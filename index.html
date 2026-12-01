@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameZone Store - E-commerce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-container">
+      <h1>🎮 GameZone Store</h1>
+
+      <!-- Campo de Busca em Tempo Real -->
+      <div class="busca-container">
+        <input 
+          type="search" 
+          id="campo-busca" 
+          placeholder="Buscar produto pelo nome..."
+          aria-label="Buscar produto pelo nome"
+        >
+      </div>
+
+      <!-- Contador de Carrinho -->
+      <div class="carrinho-badge">
+        🛒 Carrinho: <span id="contador-carrinho">0</span>
+      </div>
+    </div>
+
+    <!-- Barra de Filtros por Categoria -->
+    <nav class="filtros-container" aria-label="Filtro de categorias">
+      <button class="btn-filtro ativo" data-categoria="Todos">Todos</button>
+      <button class="btn-filtro" data-categoria="Consoles">Consoles</button>
+      <button class="btn-filtro" data-categoria="Jogos">Jogos</button>
+      <button class="btn-filtro" data-categoria="Acessórios">Acessórios</button>
+      <span id="contador-produtos" class="info-resultados">Carregando...</span>
+    </nav>
+  </header>
+
+  <main id="vitrine" class="vitrine-grid"></main>
+
+  <footer>
+    <p>&copy; 2026 GameZone Store - Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
